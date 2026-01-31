@@ -80,4 +80,4 @@ pnpm test:run
 - Skeleton-лоадеры
 - Toast-уведомления
 
-## Демо - `http://localhost:5173`
+## Демо - (https://shop-app-sage.vercel.app)
